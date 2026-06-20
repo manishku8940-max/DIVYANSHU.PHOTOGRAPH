@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divyanshu Gaur — Photography</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@200;300;400;500&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">DG</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reels">Reels</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="openModal()">Book Session</button>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="starsCanvas"></canvas>
+    <div class="hero-bg-orb orb1"></div>
+    <div class="hero-bg-orb orb2"></div>
+    <div class="hero-bg-orb orb3"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Visual Storyteller &nbsp;·&nbsp; India</p>
+      <h1 class="floating-name" id="floatingName">
+        <span>D</span><span>I</span><span>V</span><span>Y</span><span>A</span><span>N</span><span>S</span><span>H</span><span>U</span>
+        <br/>
+        <span class="fn-last">GAUR</span>
+      </h1>
+      <p class="hero-tagline">Capturing <em>moments</em> that breathe forever.</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-primary">Explore Work</a>
+        <a href="#reels" class="btn-ghost">Watch Reels ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <div class="hero-cards">
+      <div class="hero-card card-a tilt-card">
+        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400&q=80" alt="Photography" />
+        <div class="card-glow"></div>
+      </div>
+      <div class="hero-card card-b tilt-card">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=400&q=80" alt="Photography" />
+        <div class="card-glow"></div>
+      </div>
+      <div class="hero-card card-c tilt-card">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&q=80" alt="Photography" />
+        <div class="card-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Portrait &nbsp;·&nbsp; Landscape &nbsp;·&nbsp; Street &nbsp;·&nbsp; Fashion &nbsp;·&nbsp; Events &nbsp;·&nbsp; Conceptual &nbsp;·&nbsp; Fine Art &nbsp;·&nbsp; Wedding &nbsp;·&nbsp;</span>
+      <span>Portrait &nbsp;·&nbsp; Landscape &nbsp;·&nbsp; Street &nbsp;·&nbsp; Fashion &nbsp;·&nbsp; Events &nbsp;·&nbsp; Conceptual &nbsp;·&nbsp; Fine Art &nbsp;·&nbsp; Wedding &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <p class="section-eyebrow">Portfolio</p>
+      <h2 class="section-title">Selected <em>Works</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-tall tilt-card">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=600&q=80" alt="Portrait" />
+        <div class="gi-overlay"><span>Portrait Series</span></div>
+      </div>
+      <div class="gallery-item gi-wide tilt-card">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Wedding" />
+        <div class="gi-overlay"><span>Wedding Chronicles</span></div>
+      </div>
+      <div class="gallery-item gi-square tilt-card">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=500&q=80" alt="Street" />
+        <div class="gi-overlay"><span>Street Light</span></div>
+      </div>
+      <div class="gallery-item gi-square tilt-card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500&q=80" alt="Landscape" />
+        <div class="gi-overlay"><span>Golden Hour</span></div>
+      </div>
+      <div class="gallery-item gi-tall tilt-card">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&q=80" alt="Fashion" />
+        <div class="gi-overlay"><span>Editorial</span></div>
+      </div>
+      <div class="gallery-item gi-wide tilt-card">
+        <img src="https://images.unsplash.com/photo-1504703395950-b89145a5425b?w=800&q=80" alt="Night" />
+        <div class="gi-overlay"><span>Night Stories</span></div>
+      </div>
+      <div class="gallery-item gi-square tilt-card">
+        <img src="https://images.unsplash.com/photo-1473177104440-ffee2f376098?w=500&q=80" alt="Architecture" />
+        <div class="gi-overlay"><span>Architecture</span></div>
+      </div>
+      <div class="gallery-item gi-square tilt-card">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500&q=80" alt="Concert" />
+        <div class="gi-overlay"><span>Concerts</span></div>
+      </div>
+    </div>
+    <div class="gallery-cta">
+      <a href="https://www.instagram.com/divyanshukumar069/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <i class="fab fa-instagram"></i> &nbsp;View Full Portfolio on Instagram
+      </a>
+    </div>
+  </section>
+
+  <!-- REELS -->
+  <section class="reels-section" id="reels">
+    <div class="section-header">
+      <p class="section-eyebrow">In Motion</p>
+      <h2 class="section-title">Reels &amp; <em>Stories</em></h2>
+    </div>
+    <div class="reels-grid">
+      <div class="reel-card tilt-card">
+        <video autoplay muted loop>
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"/>
+        </video>
+        <div class="reel-label">Behind the Lens</div>
+      </div>
+      <div class="reel-card reel-card--tall tilt-card">
+        <video autoplay muted loop>
+          <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4"/>
+        </video>
+        <div class="reel-label">Golden Moments</div>
+      </div>
+      <div class="reel-card tilt-card">
+        <video autoplay muted loop>
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"/>
+        </video>
+        <div class="reel-label">Street Chronicles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-img-wrap tilt-card">
+        <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=700&q=80" alt="Photographer" />
+        <div class="about-badge">
+          <span class="stat-n" data-count="500">0</span><span>+<br/>Sessions</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">The Artist</p>
+        <h2 class="section-title">Hello, I'm<br/><em>Divyanshu Gaur</em></h2>
+        <p class="about-body">I'm a visual storyteller based in India, weaving light, shadow, and emotion into photographs that refuse to be forgotten. Every frame I create is a conversation between the seen and the felt.</p>
+        <p class="about-body">From intimate portraits to cinematic landscapes, my lens explores the poetry hidden in everyday life. Let me tell your story.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-n" data-count="5">0</span><span class="stat-l">Years<br/>Experience</span></div>
+          <div class="stat"><span class="stat-n" data-count="300">0</span><span class="stat-l">Happy<br/>Clients</span></div>
+          <div class="stat"><span class="stat-n" data-count="12">0</span><span class="stat-l">Awards<br/>Won</span></div>
+        </div>
+        <a href="https://www.instagram.com/divyanshukumar069/" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fab fa-instagram"></i> &nbsp;@divyanshukumar069</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + REGISTRATION -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-eyebrow">Work Together</p>
+      <h2 class="section-title">Book a <em>Session</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's create something extraordinary.</h3>
+        <p>Every great photograph starts with a conversation. Reach out and let's frame your story together.</p>
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <span class="info-label">Instagram</span>
+              <a href="https://www.instagram.com/divyanshukumar069/" target="_blank" rel="noopener noreferrer">@divyanshukumar069</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="info-label">Location</span>
+              <span>India, NEW DELHI,(VARANASI)</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fas fa-camera"></i></div>
+            <div>
+              <span class="info-label">Speciality</span>
+              <span>Portrait · Wedding · Street</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="https://www.instagram.com/divyanshukumar069/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn" title="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- REGISTRATION BOX -->
+      <div class="reg-box" id="regBox">
+        <div class="reg-glow"></div>
+        <h3 class="reg-title">Register for a Session</h3>
+        <p class="reg-subtitle">Fill in your details and Divyanshu will get back within 24 hrs.</p>
+        <form class="reg-form" id="regForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" />
+            </div>
+            <div class="form-group">
+              <label for="sessionType">Session Type</label>
+              <select id="sessionType" required>
+                <option value="" disabled selected>Select type</option>
+                <option>Portrait Session</option>
+                
+                <option>Fashion / Editorial</option>
+                <option>Event Coverage</option>
+                <option>Street Photography</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="preferredDate">Preferred Date</label>
+            <input id="preferredDate" type="date" />
+          </div>
+          <div class="form-group full">
+            <label>Tell me about your vision</label>
+            <textarea placeholder="Describe your dream shoot — location, mood, style…" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <span class="btn-text">Send Booking Request</span>
+            <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+          <h4>Request Sent!</h4>
+          <p>Divyanshu will contact you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">DIVYANSHU GAUR</div>
+      <p class="footer-tagline">Light. Shadow. Story.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Divyanshu Gaur Photography. All rights reserved.</span>
+      <a href="https://www.instagram.com/divyanshukumar069/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close modal" title="Close modal"><i class="fas fa-times"></i></button>
+      <h3>Quick Booking</h3>
+      <p>Jump to the registration form to book your session with Divyanshu.</p>
+      <a href="#contact" class="btn-primary" onclick="closeModal()">Go to Registration</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
